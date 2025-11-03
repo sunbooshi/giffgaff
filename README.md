@@ -25,6 +25,6 @@
 2. 杀掉所有APP
 3. 打开浏览器关闭所有标签
 4. 开启Giffgaff的数据漫游
-5. 在浏览器中打开第1步复制的链接https://raw.githubusercontent.com/sunbooshi/giffgaff/refs/heads/main/giffgaff.txt
-6. 打开成功之后关闭数据漫游，第二天会在Giffgaff看到账单，我消耗了`£0.02`
+5. 在浏览器中打开第1步复制的链接 https://raw.githubusercontent.com/sunbooshi/giffgaff/refs/heads/main/giffgaff.txt
+6. 网页显示`sunbooshi`后关闭数据漫游，第二天会在Giffgaff看到账单，我消耗了`£0.02`
 
